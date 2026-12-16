@@ -8,6 +8,12 @@
     <th align="left">Merged PRs</th>
   </tr>
   <tr>
+    <td align="center"><img src="https://github.com/morluto.png?size=96" width="40" height="40" alt="morluto"></td>
+    <td><a href="https://github.com/morluto/rea"><b>morluto/rea</b></a></td>
+    <td align="center"><a href="https://github.com/morluto/rea/stargazers"><img src="https://img.shields.io/github/stars/morluto/rea?style=social&label=Star" width="150" alt="morluto/rea stars"></a></td>
+    <td><a href="https://github.com/morluto/rea/pull/2342" title="fix(managed): classify 32-bit-preferred assemblies as platform neutral"><ins>#2342</ins></a> &nbsp; <a href="https://github.com/morluto/rea/pull/2344" title="fix(adb): keep the device&#x27;s refusal when a package change exits nonzero"><ins>#2344</ins></a> &nbsp; <a href="https://github.com/morluto/rea/pull/2347" title="fix(javascript): keep ASAR-named files without an ASAR header opaque"><ins>#2347</ins></a> &nbsp; <a href="https://github.com/morluto/rea/pull/2354" title="fix(adb): report the device state when a push cannot probe the path"><ins>#2354</ins></a> &nbsp; <a href="https://github.com/morluto/rea/pull/2359" title="fix(adb): count requested permissions that the device marks restricted"><ins>#2359</ins></a></td>
+  </tr>
+  <tr>
     <td align="center"><img src="https://github.com/github.png?size=96" width="40" height="40" alt="github"></td>
     <td><a href="https://github.com/github/spec-kit"><b>github/spec-kit</b></a></td>
     <td align="center"><a href="https://github.com/github/spec-kit/stargazers"><img src="https://img.shields.io/github/stars/github/spec-kit?style=social&label=Star" width="150" alt="github/spec-kit stars"></a></td>
@@ -24,12 +30,6 @@
     <td><a href="https://github.com/bytedance/deer-flow"><b>bytedance/deer-flow</b></a></td>
     <td align="center"><a href="https://github.com/bytedance/deer-flow/stargazers"><img src="https://img.shields.io/github/stars/bytedance/deer-flow?style=social&label=Star" width="139" alt="bytedance/deer-flow stars"></a></td>
     <td><a href="https://github.com/bytedance/deer-flow/pull/5839" title="fix(exa): coerce configured result limits before calling the SDK"><ins>#5839</ins></a> &nbsp; <a href="https://github.com/bytedance/deer-flow/pull/5840" title="fix(gateway): treat a blank GATEWAY_WORKERS and Lark broker port/timeout as unset"><ins>#5840</ins></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github.com/HKUDS.png?size=96" width="40" height="40" alt="HKUDS"></td>
-    <td><a href="https://github.com/HKUDS/LightRAG"><b>HKUDS/LightRAG</b></a></td>
-    <td align="center"><a href="https://github.com/HKUDS/LightRAG/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/LightRAG?style=social&label=Star" width="139" alt="HKUDS/LightRAG stars"></a></td>
-    <td><a href="https://github.com/HKUDS/LightRAG/pull/4074" title="fix(gemini): parse GOOGLE_GENAI_USE_VERTEXAI like the google-genai SDK"><ins>#4074</ins></a> &nbsp; <a href="https://github.com/HKUDS/LightRAG/pull/5064" title="fix(llm): keep the binding default for a blank or unparseable numeric provider option"><ins>#5064</ins></a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/Tencent.png?size=96" width="40" height="40" alt="Tencent"></td>
